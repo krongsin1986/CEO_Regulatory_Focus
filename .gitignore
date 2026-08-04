@@ -1,0 +1,25 @@
+# ===== ห้าม commit ข้อมูลดิบ/ผลรัน (ความเป็นส่วนตัว + ขนาดไฟล์) =====
+*.dta
+*.log
+*.smcl
+logs/
+5.dta
+
+# ข้อมูลบริษัทจริง 30 แถว (ใช้แค่ default ควบคุม -> แอปมี fallback อยู่แล้ว)
+app/reconcile_sample.csv
+
+# ผลลัพธ์ back-test ที่ไม่จำเป็นบน cloud
+backtest_results.csv
+calibration_plot.png
+app/backtest_walkforward.dta
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# ===== ต้อง commit (โมเดลสำหรับแอป) =====
+# app/coef.csv
+# app/vcov.csv
+# app/model_meta.csv
